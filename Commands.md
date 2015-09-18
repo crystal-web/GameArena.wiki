@@ -15,3 +15,6 @@ For administrator and creator
 
 
 That's it for GameArena - It's just a base for game mode.
+
+Game mode command
+* [TDM Commands](https://github.com/crystal-web/GameArena/wiki/TDM-Commands)
