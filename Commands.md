@@ -6,6 +6,8 @@ For user only
 * /arena join <arena name> - Join a arena
 
 For administrator and creator
+* /arena create <arena name> - Create arena
+* /arena load <arena name> - Load arena
 * /arena mode list - Show all mode available
 * /arena mode <game mode> - Select a arena mode (tdm, dm, ctf, ktk)
 * /arena set [argument] - Set a parameter (from the arena game mode)
